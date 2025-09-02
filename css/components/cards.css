@@ -1,0 +1,57 @@
+.card {
+  width: 300px;
+  padding: 16px;
+  background-color: white;
+  margin: 40px 0;
+}
+
+.card-img {
+  height: 200px;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  justify-content: flex-end;
+  padding: 12px;
+  margin-bottom: 24px;
+}
+
+.card-img i {
+  font-size: 30px;
+  color: white;
+}
+
+.card-info {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-info h4, p {
+  margin: 0;
+}
+
+.card-info i {
+  color: goldenrod;
+}
+
+.card-rating {
+  display: flex;
+}
+
+.card-rating p {
+  color: lightgray;
+  margin-left: 12px;
+}
+
+.card hr {
+  margin-top: 80px;
+  color: lightgray;
+}
+
+.card a {
+  text-decoration: none;
+  color: lightgray;
+}
+
+.text-center {
+  text-align: center;
+}

@@ -1,0 +1,6 @@
+.container {
+  /* TODO */
+  display: flex;
+  flex-wrap: wrap; /* wrap the cards according to devise width */
+  justify-content: space-evenly;
+}
